@@ -93,3 +93,16 @@
 .hero-btn-sub{background:#fff;color:#2e7d5b;border:2px solid #2e7d5b}
 .hero-btn:focus-visible{outline:3px solid #9ccc65;outline-offset:3px}
 @media(max-width:600px){.hero-buttons{flex-direction:column;align-items:stretch}.hero-btn{width:100%;box-sizing:border-box}}
+
+/* 導線を最初の画面で見つけやすくする調整 */
+.hero{padding-top:38px;padding-bottom:64px;min-height:700px}
+.hero h1{line-height:1.65}
+.hero-description{font-size:14px;line-height:2.15;margin-top:22px}
+.hero .hero-buttons{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px;position:relative;z-index:2}
+.hero .hero-btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:15px 28px;border-radius:999px;font-size:16px;font-weight:700;line-height:1.4;text-decoration:none;box-shadow:0 8px 20px rgba(46,125,91,.18)}
+.hero .hero-btn-main{background:#2e7d5b;color:#fff;border:2px solid #2e7d5b}
+.hero .hero-btn-sub{background:#fff;color:#2e7d5b;border:2px solid #2e7d5b}
+.hero .hero-btn:hover{transform:translateY(-2px)}
+.hero .hero-about-link{margin-top:20px;font-size:12px}
+@media(max-width:900px){.hero{min-height:auto;padding-top:34px}}
+@media(max-width:600px){.hero{padding-top:30px}.hero h1{line-height:1.6}.hero-description{font-size:13px}.hero .hero-buttons{flex-direction:column;align-items:stretch}.hero .hero-btn{width:100%;box-sizing:border-box;font-size:15px}}
